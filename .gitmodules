@@ -1,0 +1,18 @@
+[submodule "libs/mathlib4"]
+	path = libs/mathlib4
+	url = https://github.com/leanprover-community/mathlib4.git
+[submodule "libs/nanodb"]
+	path = libs/nanodb
+	url = https://github.com/dusty-nv/NanoDB.git
+[submodule "libs/mathematics_in_lean"]
+	path = libs/mathematics_in_lean
+	url = https://github.com/leanprover-community/mathematics_in_lean.git
+[submodule "libs/PythonMathematicaHandbook"]
+	path = libs/PythonMathematicaHandbook
+	url = https://github.com/drvinceknight/Python-Mathematics-Handbook.git
+[submodule "libs/d2l-en-colab"]
+	path = libs/d2l-en-colab
+	url = https://github.com/d2l-ai/d2l-en-colab.git
+[submodule "libs/nanochat"]
+	path = libs/nanochat
+	url = https://github.com/karpathy/nanochat.git

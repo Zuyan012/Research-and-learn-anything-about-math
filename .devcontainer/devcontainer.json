@@ -1,0 +1,4 @@
+{
+  "name": "Math Research Env",
+  "postCreateCommand": "git submodule update --init --recursive"
+}
